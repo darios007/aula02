@@ -1,0 +1,1 @@
+Detalhamento ento do front
